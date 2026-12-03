@@ -29,4 +29,4 @@ En los minijuegos sigue los indicadores de pantalla. En los rescates se introduc
 
 ## Créditos de assets de terceros
 
-Pendiente de confirmar los autores, fuentes y licencias de los sprites, música y efectos de sonido proporcionados al equipo.
+IA.
