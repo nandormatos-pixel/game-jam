@@ -1,6 +1,6 @@
 # Submarino 14
 
-Roguelike submarino 2D de exploración y combate, inspirado en la conservación de los océanos y el ODS 14. Incluye partida individual y cooperativo local para dos jugadores.
+Roguelike submarino 2D de exploración y combate, inspirado en juegos roguelike y el ODS 14. Incluye partida individual y cooperativo local para dos jugadores.
 
 ## Integrantes
 
