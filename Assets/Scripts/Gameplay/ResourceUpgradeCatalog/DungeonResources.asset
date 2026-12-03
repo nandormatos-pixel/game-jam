@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a219b783b1bc37d489ebec350d72c15d, type: 3}
+  m_Name: DungeonResources
+  m_EditorClassIdentifier: Assembly-CSharp::ODS14.Gameplay.FloorResourceProfile
+  slots:
+  - id: scrap
+    contents:
+      resource: {fileID: 11400000, guid: a510f607622c15348acaf3e8497b5b1a, type: 2}
+      quantity: 12
+  - id: iron
+    contents:
+      resource: {fileID: 11400000, guid: 044093f490a8d7546a443025c895f8f5, type: 2}
+      quantity: 2
+  - id: gold
+    contents:
+      resource: {fileID: 11400000, guid: 600801b41be34d60a6e1e87f7541bc9c, type: 2}
+      quantity: 2
+  - id: oil
+    contents:
+      resource: {fileID: 11400000, guid: b691286b7fe345446a50a1eec45ae850, type: 2}
+      quantity: 4

@@ -1,0 +1,336 @@
+{
+  "generator": "Kelp Lab 1.0",
+  "configuration": {
+    "length": 256,
+    "width": 152,
+    "gap": 224,
+    "side": "both",
+    "density": 88,
+    "height": 256,
+    "preset": "giant",
+    "base": "#423956",
+    "tip": "#63487f",
+    "sway": 8,
+    "seed": 1482,
+    "bulbs": true,
+    "glowColor": "#b7a1ff",
+    "frequency": 36,
+    "radius": 12,
+    "intensity": 78,
+    "pulse": true,
+    "frames": 16,
+    "fps": 8,
+    "scale": 1,
+    "ppu": 32,
+    "background": "ocean"
+  },
+  "texture": {
+    "width": 608,
+    "height": 2048,
+    "cellWidth": 152,
+    "cellHeight": 256,
+    "columns": 4,
+    "rows": 8,
+    "framesPerSide": 16,
+    "rowsPerSide": 4,
+    "pixelsPerUnit": 32,
+    "fps": 8,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "padding": 0,
+    "origin": "top-left"
+  },
+  "sprites": [
+    {
+      "name": "kelp_left_00",
+      "side": "left",
+      "frame": 0,
+      "x": 0,
+      "y": 0,
+      "width": 152,
+      "height": 256
+    },
+    {
+      "name": "kelp_left_01",
+      "side": "left",
+      "frame": 1,
+      "x": 152,
+      "y": 0,
+      "width": 152,
+      "height": 256
+    },
+    {
+      "name": "kelp_left_02",
+      "side": "left",
+      "frame": 2,
+      "x": 304,
+      "y": 0,
+      "width": 152,
+      "height": 256
+    },
+    {
+      "name": "kelp_left_03",
+      "side": "left",
+      "frame": 3,
+      "x": 456,
+      "y": 0,
+      "width": 152,
+      "height": 256
+    },
+    {
+      "name": "kelp_left_04",
+      "side": "left",
+      "frame": 4,
+      "x": 0,
+      "y": 256,
+      "width": 152,
+      "height": 256
+    },
+    {
+      "name": "kelp_left_05",
+      "side": "left",
+      "frame": 5,
+      "x": 152,
+      "y": 256,
+      "width": 152,
+      "height": 256
+    },
+    {
+      "name": "kelp_left_06",
+      "side": "left",
+      "frame": 6,
+      "x": 304,
+      "y": 256,
+      "width": 152,
+      "height": 256
+    },
+    {
+      "name": "kelp_left_07",
+      "side": "left",
+      "frame": 7,
+      "x": 456,
+      "y": 256,
+      "width": 152,
+      "height": 256
+    },
+    {
+      "name": "kelp_left_08",
+      "side": "left",
+      "frame": 8,
+      "x": 0,
+      "y": 512,
+      "width": 152,
+      "height": 256
+    },
+    {
+      "name": "kelp_left_09",
+      "side": "left",
+      "frame": 9,
+      "x": 152,
+      "y": 512,
+      "width": 152,
+      "height": 256
+    },
+    {
+      "name": "kelp_left_10",
+      "side": "left",
+      "frame": 10,
+      "x": 304,
+      "y": 512,
+      "width": 152,
+      "height": 256
+    },
+    {
+      "name": "kelp_left_11",
+      "side": "left",
+      "frame": 11,
+      "x": 456,
+      "y": 512,
+      "width": 152,
+      "height": 256
+    },
+    {
+      "name": "kelp_left_12",
+      "side": "left",
+      "frame": 12,
+      "x": 0,
+      "y": 768,
+      "width": 152,
+      "height": 256
+    },
+    {
+      "name": "kelp_left_13",
+      "side": "left",
+      "frame": 13,
+      "x": 152,
+      "y": 768,
+      "width": 152,
+      "height": 256
+    },
+    {
+      "name": "kelp_left_14",
+      "side": "left",
+      "frame": 14,
+      "x": 304,
+      "y": 768,
+      "width": 152,
+      "height": 256
+    },
+    {
+      "name": "kelp_left_15",
+      "side": "left",
+      "frame": 15,
+      "x": 456,
+      "y": 768,
+      "width": 152,
+      "height": 256
+    },
+    {
+      "name": "kelp_right_00",
+      "side": "right",
+      "frame": 0,
+      "x": 0,
+      "y": 1024,
+      "width": 152,
+      "height": 256
+    },
+    {
+      "name": "kelp_right_01",
+      "side": "right",
+      "frame": 1,
+      "x": 152,
+      "y": 1024,
+      "width": 152,
+      "height": 256
+    },
+    {
+      "name": "kelp_right_02",
+      "side": "right",
+      "frame": 2,
+      "x": 304,
+      "y": 1024,
+      "width": 152,
+      "height": 256
+    },
+    {
+      "name": "kelp_right_03",
+      "side": "right",
+      "frame": 3,
+      "x": 456,
+      "y": 1024,
+      "width": 152,
+      "height": 256
+    },
+    {
+      "name": "kelp_right_04",
+      "side": "right",
+      "frame": 4,
+      "x": 0,
+      "y": 1280,
+      "width": 152,
+      "height": 256
+    },
+    {
+      "name": "kelp_right_05",
+      "side": "right",
+      "frame": 5,
+      "x": 152,
+      "y": 1280,
+      "width": 152,
+      "height": 256
+    },
+    {
+      "name": "kelp_right_06",
+      "side": "right",
+      "frame": 6,
+      "x": 304,
+      "y": 1280,
+      "width": 152,
+      "height": 256
+    },
+    {
+      "name": "kelp_right_07",
+      "side": "right",
+      "frame": 7,
+      "x": 456,
+      "y": 1280,
+      "width": 152,
+      "height": 256
+    },
+    {
+      "name": "kelp_right_08",
+      "side": "right",
+      "frame": 8,
+      "x": 0,
+      "y": 1536,
+      "width": 152,
+      "height": 256
+    },
+    {
+      "name": "kelp_right_09",
+      "side": "right",
+      "frame": 9,
+      "x": 152,
+      "y": 1536,
+      "width": 152,
+      "height": 256
+    },
+    {
+      "name": "kelp_right_10",
+      "side": "right",
+      "frame": 10,
+      "x": 304,
+      "y": 1536,
+      "width": 152,
+      "height": 256
+    },
+    {
+      "name": "kelp_right_11",
+      "side": "right",
+      "frame": 11,
+      "x": 456,
+      "y": 1536,
+      "width": 152,
+      "height": 256
+    },
+    {
+      "name": "kelp_right_12",
+      "side": "right",
+      "frame": 12,
+      "x": 0,
+      "y": 1792,
+      "width": 152,
+      "height": 256
+    },
+    {
+      "name": "kelp_right_13",
+      "side": "right",
+      "frame": 13,
+      "x": 152,
+      "y": 1792,
+      "width": 152,
+      "height": 256
+    },
+    {
+      "name": "kelp_right_14",
+      "side": "right",
+      "frame": 14,
+      "x": 304,
+      "y": 1792,
+      "width": 152,
+      "height": 256
+    },
+    {
+      "name": "kelp_right_15",
+      "side": "right",
+      "frame": 15,
+      "x": 456,
+      "y": 1792,
+      "width": 152,
+      "height": 256
+    }
+  ],
+  "notes": "Base and halo share identical layout. Halo has alpha and is not HDR. Preview background is not exported."
+}

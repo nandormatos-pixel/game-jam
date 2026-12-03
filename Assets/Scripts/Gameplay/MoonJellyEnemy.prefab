@@ -1,0 +1,303 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &8871307929397912704
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2476302474936294144}
+  - component: {fileID: 922241900285917538}
+  - component: {fileID: 8154140025486631320}
+  - component: {fileID: 8970890582287296880}
+  - component: {fileID: 6316993032180645117}
+  - component: {fileID: 2832339063816927983}
+  - component: {fileID: 4780248199348215690}
+  - component: {fileID: 4659533307813569635}
+  - component: {fileID: 6567715494866585363}
+  - component: {fileID: 5142098420905077541}
+  m_Layer: 0
+  m_Name: MoonJellyEnemy
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2476302474936294144
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8871307929397912704}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 0.35, y: 0.35, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1506765084210233267}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!50 &922241900285917538
+Rigidbody2D:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8871307929397912704}
+  m_BodyType: 0
+  m_Simulated: 1
+  m_UseFullKinematicContacts: 0
+  m_UseAutoMass: 0
+  m_Mass: 1
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_GravityScale: 0
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_Interpolate: 1
+  m_SleepingMode: 1
+  m_CollisionDetection: 1
+  m_Constraints: 4
+--- !u!58 &8154140025486631320
+CircleCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8871307929397912704}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0}
+  m_Radius: 0.35
+--- !u!114 &8970890582287296880
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8871307929397912704}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 997c33b98777a5f408c36a94ce636f17, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ODS14.Gameplay.EnemyHealth
+  maxHealth: 40
+--- !u!114 &6316993032180645117
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8871307929397912704}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 521caa19e4f81384d8efd1acb49e19df, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ODS14.Gameplay.EnemyMotor
+  acceleration: 8
+--- !u!114 &2832339063816927983
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8871307929397912704}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3756eab49a97d8344b3089d90d1950a0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ODS14.Gameplay.EnemyAttack
+  damage: 12
+  contactRadius: 0.54
+--- !u!114 &4780248199348215690
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8871307929397912704}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5edaaebfa920df240b7c5c8c28996f72, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ODS14.Gameplay.EnemyBrain
+  target: {fileID: 0}
+  startsAggressive: 0
+  patrolRadius: 2
+  patrolSpeed: 1.1
+  detectionRange: 5.56
+  attackRange: 3.75
+  chaseSpeed: 2
+  chargeSpeed: 4.5
+  prepareDuration: 0.5
+  chargeDuration: 1.02
+  recoveryDuration: 1.82
+  minChargeInterval: 3
+  maxChargeInterval: 6
+  chargeChance: 0.65
+  retryInterval: 1
+  patrolArrivalDistance: 0.35
+  patrolDestinationTimeout: 5
+--- !u!114 &4659533307813569635
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8871307929397912704}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d44f841ad83d43f43840e69d5f6cdfe4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ODS14.Gameplay.EelAnimationAdapter
+  visual: {fileID: 3356581017541373997}
+  referenceSpeed: 3
+  referenceAcceleration: 8
+  response: 5
+  intensityMultiplier: 1
+  frequencyMultiplier: 1
+  flexibilityMultiplier: 1
+  detectedIris: {r: 1, g: 0.85, b: 0.15, a: 1}
+  chargeIris: {r: 1, g: 0.12, b: 0.08, a: 1}
+--- !u!114 &6567715494866585363
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8871307929397912704}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 601db0547ac133245b8470db0def0298, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ODS14.Gameplay.EnemyNavigation
+  cellSize: 0.6
+  clearance: 0.4
+  repathInterval: 0.6
+  obstacleLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+--- !u!114 &5142098420905077541
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8871307929397912704}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8c8ba56bcf7a87048b59a65a0858ce6b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ODS14.Gameplay.EnemyResourceDrop
+  pickupPrefab: {fileID: 1897159246049893188, guid: e7883e416586532469cf5bc58eb4d065, type: 3}
+  contents:
+    resource: {fileID: 11400000, guid: 011884bef8b8da74885dfee5e79a9285, type: 2}
+    quantity: 3
+--- !u!1001 &7816331058922667292
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2476302474936294144}
+    m_Modifications:
+    - target: {fileID: 2165485228356218282, guid: df20c5c0662f8cc42a4cf68638f7d663, type: 3}
+      propertyPath: m_Name
+      value: Medusa luna
+      objectReference: {fileID: 0}
+    - target: {fileID: 8687502449532977839, guid: df20c5c0662f8cc42a4cf68638f7d663, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8687502449532977839, guid: df20c5c0662f8cc42a4cf68638f7d663, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8687502449532977839, guid: df20c5c0662f8cc42a4cf68638f7d663, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8687502449532977839, guid: df20c5c0662f8cc42a4cf68638f7d663, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8687502449532977839, guid: df20c5c0662f8cc42a4cf68638f7d663, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8687502449532977839, guid: df20c5c0662f8cc42a4cf68638f7d663, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8687502449532977839, guid: df20c5c0662f8cc42a4cf68638f7d663, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8687502449532977839, guid: df20c5c0662f8cc42a4cf68638f7d663, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8687502449532977839, guid: df20c5c0662f8cc42a4cf68638f7d663, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8687502449532977839, guid: df20c5c0662f8cc42a4cf68638f7d663, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: df20c5c0662f8cc42a4cf68638f7d663, type: 3}
+--- !u!4 &1506765084210233267 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8687502449532977839, guid: df20c5c0662f8cc42a4cf68638f7d663, type: 3}
+  m_PrefabInstance: {fileID: 7816331058922667292}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &3356581017541373997 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4822747212854283569, guid: df20c5c0662f8cc42a4cf68638f7d663, type: 3}
+  m_PrefabInstance: {fileID: 7816331058922667292}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 59410d21f93efd643b0b2cdc2c9ccea2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Abyss.CreatureLab::Abyss.CreatureLab.EelVisual

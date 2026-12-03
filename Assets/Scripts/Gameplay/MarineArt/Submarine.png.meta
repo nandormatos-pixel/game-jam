@@ -1,0 +1,907 @@
+fileFormatVersion: 2
+guid: 3dad5344bfd55016b4014d2dc7c86d38
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5625279301000000000
+    second: idle_01
+  - first:
+      213: 5625279301000000001
+    second: idle_02
+  - first:
+      213: 5625279301000000002
+    second: idle_03
+  - first:
+      213: 5625279301000000003
+    second: idle_04
+  - first:
+      213: 5625279301000000004
+    second: idle_05
+  - first:
+      213: 5625279301000000005
+    second: idle_06
+  - first:
+      213: 5625279301000000006
+    second: idle_07
+  - first:
+      213: 5625279301000000007
+    second: idle_08
+  - first:
+      213: 5625279301000000008
+    second: cruising_01
+  - first:
+      213: 5625279301000000009
+    second: cruising_02
+  - first:
+      213: 5625279301000000010
+    second: cruising_03
+  - first:
+      213: 5625279301000000011
+    second: cruising_04
+  - first:
+      213: 5625279301000000012
+    second: cruising_05
+  - first:
+      213: 5625279301000000013
+    second: cruising_06
+  - first:
+      213: 5625279301000000014
+    second: cruising_07
+  - first:
+      213: 5625279301000000015
+    second: cruising_08
+  - first:
+      213: 5625279301000000016
+    second: rising_01
+  - first:
+      213: 5625279301000000017
+    second: rising_02
+  - first:
+      213: 5625279301000000018
+    second: rising_03
+  - first:
+      213: 5625279301000000019
+    second: rising_04
+  - first:
+      213: 5625279301000000020
+    second: diving_01
+  - first:
+      213: 5625279301000000021
+    second: diving_02
+  - first:
+      213: 5625279301000000022
+    second: diving_03
+  - first:
+      213: 5625279301000000023
+    second: diving_04
+  - first:
+      213: 5625279301000000024
+    second: damage_01
+  - first:
+      213: 5625279301000000025
+    second: damage_02
+  - first:
+      213: 5625279301000000026
+    second: damage_03
+  - first:
+      213: 5625279301000000027
+    second: damage_04
+  - first:
+      213: 5625279301000000028
+    second: bubbles_01
+  - first:
+      213: 5625279301000000029
+    second: bubbles_02
+  - first:
+      213: 5625279301000000030
+    second: bubbles_03
+  - first:
+      213: 5625279301000000031
+    second: bubbles_04
+  - first:
+      213: 5625279301000000032
+    second: thrust_01
+  - first:
+      213: 5625279301000000033
+    second: thrust_02
+  - first:
+      213: 5625279301000000034
+    second: thrust_03
+  - first:
+      213: 5625279301000000035
+    second: thrust_04
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    enableMipMap: 0
+    sRGBTexture: 1
+  isReadable: 0
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  spritePixelsToUnits: 112
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  textureType: 8
+  textureShape: 1
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    textureFormat: -1
+    textureCompression: 0
+    overridden: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: idle_01
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1280
+        width: 320
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15f639d94d265cc4a8458da3cee735ff
+      internalID: 5625279301000000000
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_02
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 1280
+        width: 320
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0355b287397d524889de38c6f7640e80
+      internalID: 5625279301000000001
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_03
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 1280
+        width: 320
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b886b520c485c8f87a21315bdaed425
+      internalID: 5625279301000000002
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_04
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 1280
+        width: 320
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caf20de3ff165cc5a737f2642a2179a3
+      internalID: 5625279301000000003
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_05
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 1280
+        width: 320
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afa501471f1a5ea38b1b4df9068a1cb7
+      internalID: 5625279301000000004
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_06
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 1280
+        width: 320
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4014f951424a50619cc2303c27c81657
+      internalID: 5625279301000000005
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_07
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 320
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1895629ae27f516cb9d1177abc4eb79b
+      internalID: 5625279301000000006
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_08
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 1024
+        width: 320
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bea4e229a1e5b518378b8310ff68a11
+      internalID: 5625279301000000007
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cruising_01
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 1024
+        width: 320
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 448200534365584eacedee203b839956
+      internalID: 5625279301000000008
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cruising_02
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 1024
+        width: 320
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd850c4acd7e57d592e95662bd53efde
+      internalID: 5625279301000000009
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cruising_03
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 1024
+        width: 320
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3d28314afc858e99b6406d2d2a5fbe2
+      internalID: 5625279301000000010
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cruising_04
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 1024
+        width: 320
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9d1097859f859faa7fe8afb6cc2aa49
+      internalID: 5625279301000000011
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cruising_05
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 320
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 379191d5c20d58928a24a5feed89bce9
+      internalID: 5625279301000000012
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cruising_06
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 768
+        width: 320
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a989842923b599da2d67fe968860545
+      internalID: 5625279301000000013
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cruising_07
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 768
+        width: 320
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29bddb71fd3257578f34a0fd0e7fe940
+      internalID: 5625279301000000014
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cruising_08
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 768
+        width: 320
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f46558d55aa58d4914e375efe8fa71c
+      internalID: 5625279301000000015
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rising_01
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 768
+        width: 320
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba3279ba1bf85c4b8f5905944cc9dddd
+      internalID: 5625279301000000016
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rising_02
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 768
+        width: 320
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f663047d26b95f0fa44fa8dcf3c77812
+      internalID: 5625279301000000017
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rising_03
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 320
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1a56fe93ede5eaea1bba58fb2de65a9
+      internalID: 5625279301000000018
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rising_04
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 512
+        width: 320
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd761b08c4175c86b7468a16be2826d0
+      internalID: 5625279301000000019
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diving_01
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 512
+        width: 320
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 196ddc0b8afe5359bd062ac56a195f06
+      internalID: 5625279301000000020
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diving_02
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 512
+        width: 320
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d731523ec7159ec86798989e4c72ff6
+      internalID: 5625279301000000021
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diving_03
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 512
+        width: 320
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29554cc05efe50689ee0264f2e27a05a
+      internalID: 5625279301000000022
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: diving_04
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 512
+        width: 320
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a53a280983665348bba04510d3e55f01
+      internalID: 5625279301000000023
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: damage_01
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 320
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc06cfae9b675882b49b19d91ef1f1a6
+      internalID: 5625279301000000024
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: damage_02
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 256
+        width: 320
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a24cc79cb5f65df78c664d5f3160f788
+      internalID: 5625279301000000025
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: damage_03
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 256
+        width: 320
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4f5c5b19f1c5288be51a211f37d2a94
+      internalID: 5625279301000000026
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: damage_04
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 256
+        width: 320
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eeeb69d2c7ad5c1ea97a15a629a2d5c9
+      internalID: 5625279301000000027
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bubbles_01
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 256
+        width: 320
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a747698b9d8356c19869acd028fad7d1
+      internalID: 5625279301000000028
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bubbles_02
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 256
+        width: 320
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ed4522d57ec5d20b4e5998f9914b112
+      internalID: 5625279301000000029
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bubbles_03
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 320
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41dc0e4137a955a19f072b5a35342788
+      internalID: 5625279301000000030
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bubbles_04
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 320
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b473ef1415c597a959de4d591d513e8
+      internalID: 5625279301000000031
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thrust_01
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 320
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 440ca250d82257c7912fe589ea666ec2
+      internalID: 5625279301000000032
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thrust_02
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 0
+        width: 320
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4172304e23b650d683f44b72e916eec4
+      internalID: 5625279301000000033
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thrust_03
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 0
+        width: 320
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 586608729f6a5085906cd5832037c6df
+      internalID: 5625279301000000034
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thrust_04
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 0
+        width: 320
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5797e0f41e7357309d28f851bbea6934
+      internalID: 5625279301000000035
+      vertices: []
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    secondaryTextures: []
+    nameFileIdTable:
+      idle_01: 5625279301000000000
+      idle_02: 5625279301000000001
+      idle_03: 5625279301000000002
+      idle_04: 5625279301000000003
+      idle_05: 5625279301000000004
+      idle_06: 5625279301000000005
+      idle_07: 5625279301000000006
+      idle_08: 5625279301000000007
+      cruising_01: 5625279301000000008
+      cruising_02: 5625279301000000009
+      cruising_03: 5625279301000000010
+      cruising_04: 5625279301000000011
+      cruising_05: 5625279301000000012
+      cruising_06: 5625279301000000013
+      cruising_07: 5625279301000000014
+      cruising_08: 5625279301000000015
+      rising_01: 5625279301000000016
+      rising_02: 5625279301000000017
+      rising_03: 5625279301000000018
+      rising_04: 5625279301000000019
+      diving_01: 5625279301000000020
+      diving_02: 5625279301000000021
+      diving_03: 5625279301000000022
+      diving_04: 5625279301000000023
+      damage_01: 5625279301000000024
+      damage_02: 5625279301000000025
+      damage_03: 5625279301000000026
+      damage_04: 5625279301000000027
+      bubbles_01: 5625279301000000028
+      bubbles_02: 5625279301000000029
+      bubbles_03: 5625279301000000030
+      bubbles_04: 5625279301000000031
+      thrust_01: 5625279301000000032
+      thrust_02: 5625279301000000033
+      thrust_03: 5625279301000000034
+      thrust_04: 5625279301000000035

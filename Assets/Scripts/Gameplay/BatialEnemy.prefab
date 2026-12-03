@@ -1,0 +1,300 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &6709098359652824473
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3948532330202191087}
+  - component: {fileID: 7838815269246279433}
+  - component: {fileID: 5279925211264895594}
+  - component: {fileID: 5113899417436609261}
+  - component: {fileID: 638696239258980403}
+  - component: {fileID: 8886935268218025151}
+  - component: {fileID: 8965952440864000203}
+  - component: {fileID: 1788083510663864467}
+  - component: {fileID: 4512951145036503165}
+  - component: {fileID: 5142098420905077541}
+  m_Layer: 0
+  m_Name: BatialEnemy
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3948532330202191087
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6709098359652824473}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 354815471532179060}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!50 &7838815269246279433
+Rigidbody2D:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6709098359652824473}
+  m_BodyType: 0
+  m_Simulated: 1
+  m_UseFullKinematicContacts: 0
+  m_UseAutoMass: 0
+  m_Mass: 1
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_GravityScale: 0
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_Interpolate: 1
+  m_SleepingMode: 1
+  m_CollisionDetection: 1
+  m_Constraints: 4
+--- !u!58 &5279925211264895594
+CircleCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6709098359652824473}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0}
+  m_Radius: 0.35
+--- !u!114 &5113899417436609261
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6709098359652824473}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 997c33b98777a5f408c36a94ce636f17, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ODS14.Gameplay.EnemyHealth
+  maxHealth: 30
+--- !u!114 &638696239258980403
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6709098359652824473}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 521caa19e4f81384d8efd1acb49e19df, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ODS14.Gameplay.EnemyMotor
+  acceleration: 8
+--- !u!114 &8886935268218025151
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6709098359652824473}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3756eab49a97d8344b3089d90d1950a0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ODS14.Gameplay.EnemyAttack
+  damage: 10
+  contactRadius: 0.58
+--- !u!114 &8965952440864000203
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6709098359652824473}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5edaaebfa920df240b7c5c8c28996f72, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ODS14.Gameplay.EnemyBrain
+  target: {fileID: 0}
+  patrolRadius: 2
+  patrolSpeed: 5.66
+  detectionRange: 5.56
+  attackRange: 3.75
+  chaseSpeed: 8.96
+  chargeSpeed: 22.21
+  prepareDuration: 0.5
+  chargeDuration: 1.02
+  recoveryDuration: 1.82
+  minChargeInterval: 3
+  maxChargeInterval: 6
+  chargeChance: 0.65
+  retryInterval: 1
+--- !u!114 &1788083510663864467
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6709098359652824473}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d44f841ad83d43f43840e69d5f6cdfe4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ODS14.Gameplay.EelAnimationAdapter
+  visual: {fileID: 8544232043056286150}
+  referenceSpeed: 3
+  referenceAcceleration: 8
+  response: 5
+  intensityMultiplier: 1
+  frequencyMultiplier: 1
+  flexibilityMultiplier: 1
+  detectedIris: {r: 1, g: 0.85, b: 0.15, a: 1}
+  chargeIris: {r: 1, g: 0.12, b: 0.08, a: 1}
+--- !u!114 &4512951145036503165
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6709098359652824473}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 601db0547ac133245b8470db0def0298, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ODS14.Gameplay.EnemyNavigation
+  cellSize: 0.6
+  clearance: 0.4
+  repathInterval: 0.6
+  obstacleLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+--- !u!1001 &6261374772070961842
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 3948532330202191087}
+    m_Modifications:
+    - target: {fileID: 1353192803469243373, guid: 0b1b4977b05867244aac5112385992df, type: 3}
+      propertyPath: m_Name
+      value: Anguila batial
+      objectReference: {fileID: 0}
+    - target: {fileID: 5911064554034244806, guid: 0b1b4977b05867244aac5112385992df, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5911064554034244806, guid: 0b1b4977b05867244aac5112385992df, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5911064554034244806, guid: 0b1b4977b05867244aac5112385992df, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5911064554034244806, guid: 0b1b4977b05867244aac5112385992df, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5911064554034244806, guid: 0b1b4977b05867244aac5112385992df, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5911064554034244806, guid: 0b1b4977b05867244aac5112385992df, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5911064554034244806, guid: 0b1b4977b05867244aac5112385992df, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5911064554034244806, guid: 0b1b4977b05867244aac5112385992df, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5911064554034244806, guid: 0b1b4977b05867244aac5112385992df, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5911064554034244806, guid: 0b1b4977b05867244aac5112385992df, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 0b1b4977b05867244aac5112385992df, type: 3}
+--- !u!4 &354815471532179060 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 5911064554034244806, guid: 0b1b4977b05867244aac5112385992df, type: 3}
+  m_PrefabInstance: {fileID: 6261374772070961842}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &8544232043056286150 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2339596814837128052, guid: 0b1b4977b05867244aac5112385992df, type: 3}
+  m_PrefabInstance: {fileID: 6261374772070961842}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 59410d21f93efd643b0b2cdc2c9ccea2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Abyss.CreatureLab::Abyss.CreatureLab.EelVisual
+--- !u!114 &5142098420905077541
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6709098359652824473}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8c8ba56bcf7a87048b59a65a0858ce6b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ODS14.Gameplay.EnemyResourceDrop
+  pickupPrefab: {fileID: 1897159246049893188, guid: e7883e416586532469cf5bc58eb4d065, type: 3}
+  contents:
+    resource: {fileID: 11400000, guid: 011884bef8b8da74885dfee5e79a9285, type: 2}
+    quantity: 3

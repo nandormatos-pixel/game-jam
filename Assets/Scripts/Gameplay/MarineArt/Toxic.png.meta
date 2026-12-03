@@ -1,0 +1,1300 @@
+fileFormatVersion: 2
+guid: b36b2169ca973b542bfcf227cbb42839
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 38555356946100257
+    second: Toxic_0
+  - first:
+      213: 2690015934078801355
+    second: Toxic_1
+  - first:
+      213: 6149465465458963020
+    second: Toxic_2
+  - first:
+      213: 6527830667767894765
+    second: Toxic_3
+  - first:
+      213: 6149630472226544955
+    second: Toxic_4
+  - first:
+      213: -6447889198967966323
+    second: Toxic_5
+  - first:
+      213: -4668645060956226896
+    second: Toxic_6
+  - first:
+      213: -7743696641031545771
+    second: Toxic_7
+  - first:
+      213: 1921019247782785346
+    second: Toxic_8
+  - first:
+      213: 4998390963498478196
+    second: Toxic_9
+  - first:
+      213: -1926556078186716916
+    second: Toxic_10
+  - first:
+      213: 5261843555786262829
+    second: Toxic_11
+  - first:
+      213: 8790101876155808237
+    second: Toxic_12
+  - first:
+      213: 7736271341620637127
+    second: Toxic_13
+  - first:
+      213: -5245212260297463152
+    second: Toxic_14
+  - first:
+      213: -1092145026038765322
+    second: Toxic_15
+  - first:
+      213: -435925571904288117
+    second: Toxic_16
+  - first:
+      213: 5076525672847260770
+    second: Toxic_17
+  - first:
+      213: -782385540431085122
+    second: Toxic_18
+  - first:
+      213: 2595761416981350891
+    second: Toxic_19
+  - first:
+      213: -1139174751733799231
+    second: Toxic_20
+  - first:
+      213: 7335169087638038332
+    second: Toxic_21
+  - first:
+      213: -5474285388637834089
+    second: Toxic_22
+  - first:
+      213: 7986689547542586762
+    second: Toxic_23
+  - first:
+      213: 5937817566839569111
+    second: Toxic_24
+  - first:
+      213: 5197644117523863462
+    second: Toxic_25
+  - first:
+      213: -456204950995458501
+    second: Toxic_26
+  - first:
+      213: -1687232030250854456
+    second: Toxic_27
+  - first:
+      213: 6642402332009521842
+    second: Toxic_28
+  - first:
+      213: -909735984972292281
+    second: Toxic_29
+  - first:
+      213: 2491746097006079925
+    second: Toxic_30
+  - first:
+      213: 7050603346780339250
+    second: Toxic_31
+  - first:
+      213: -560299335586259962
+    second: Toxic_32
+  - first:
+      213: 5522594566439837593
+    second: Toxic_33
+  - first:
+      213: 6210168508048300196
+    second: Toxic_34
+  - first:
+      213: 2801687584316527909
+    second: Toxic_35
+  - first:
+      213: -3748778763633882799
+    second: Toxic_36
+  - first:
+      213: -5170752071166119511
+    second: Toxic_37
+  - first:
+      213: -4055048981333045774
+    second: Toxic_38
+  - first:
+      213: -3330527340465664557
+    second: Toxic_39
+  - first:
+      213: -2268447138251814148
+    second: Toxic_40
+  - first:
+      213: -5170294470047678963
+    second: Toxic_41
+  - first:
+      213: -4431226273130846317
+    second: Toxic_42
+  - first:
+      213: 5678400643037493990
+    second: Toxic_43
+  - first:
+      213: 3996279699955223300
+    second: Toxic_44
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Toxic_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1536
+        height: 1024
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 120f5f294e9f88000800000000000000
+      internalID: 38555356946100257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic_1
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 1007
+        width: 63
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc558ee5d3bd45520800000000000000
+      internalID: 2690015934078801355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic_2
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 975
+        width: 57
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c42b633724a475550800000000000000
+      internalID: 6149465465458963020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic_3
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 1007
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de2d43a0863879a50800000000000000
+      internalID: 6527830667767894765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic_4
+      rect:
+        serializedVersion: 2
+        x: 931
+        y: 1007
+        width: 24
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3d1bf41550e75550800000000000000
+      internalID: 6149630472226544955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic_5
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 1007
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d85bf689fee7486a0800000000000000
+      internalID: -6447889198967966323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic_6
+      rect:
+        serializedVersion: 2
+        x: 1006
+        y: 1012
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ba72577d04a53fb0800000000000000
+      internalID: -4668645060956226896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic_7
+      rect:
+        serializedVersion: 2
+        x: 1170
+        y: 981
+        width: 29
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55cddeeceecd88490800000000000000
+      internalID: -7743696641031545771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic_8
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 1005
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 241f7cee3d4d8aa10800000000000000
+      internalID: 1921019247782785346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic_9
+      rect:
+        serializedVersion: 2
+        x: 1222
+        y: 911
+        width: 156
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47a69d3491add5540800000000000000
+      internalID: 4998390963498478196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic_10
+      rect:
+        serializedVersion: 2
+        x: 1420
+        y: 991
+        width: 37
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c01afc7447f7345e0800000000000000
+      internalID: -1926556078186716916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic_11
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 975
+        width: 17
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d298156e5d2d50940800000000000000
+      internalID: 5261843555786262829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic_12
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 997
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de9f2cb9517bcf970800000000000000
+      internalID: 8790101876155808237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic_13
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 950
+        width: 41
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cd2553fbc1cc5b60800000000000000
+      internalID: 7736271341620637127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic_14
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 1001
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09a22755d334537b0800000000000000
+      internalID: -5245212260297463152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic_15
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 996
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f8efbf92ebe7d0f0800000000000000
+      internalID: -1092145026038765322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic_16
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 967
+        width: 35
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8ac222800843f9f0800000000000000
+      internalID: -435925571904288117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic_17
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 987
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26c363fe331737640800000000000000
+      internalID: 5076525672847260770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic_18
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 943
+        width: 55
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb104390f786425f0800000000000000
+      internalID: -782385540431085122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic_19
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 983
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be986dc714ff50420800000000000000
+      internalID: 2595761416981350891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic_20
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 965
+        width: 15
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c620d15996d030f0800000000000000
+      internalID: -1139174751733799231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic_21
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 983
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c37671cfb61cbc560800000000000000
+      internalID: 7335169087638038332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic_22
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 957
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 794712b617e6704b0800000000000000
+      internalID: -5474285388637834089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic_23
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 965
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a85e99404db66de60800000000000000
+      internalID: 7986689547542586762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic_24
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 975
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dafb8cfd9d576250800000000000000
+      internalID: 5937817566839569111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic_25
+      rect:
+        serializedVersion: 2
+        x: 562
+        y: 957
+        width: 53
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a798ed59cdb12840800000000000000
+      internalID: 5197644117523863462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic_26
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 971
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b36242f930c3ba9f0800000000000000
+      internalID: -456204950995458501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic_27
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 982
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c79c37686fb598e0800000000000000
+      internalID: -1687232030250854456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic_28
+      rect:
+        serializedVersion: 2
+        x: 1076
+        y: 975
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b267ae5abd8e2c50800000000000000
+      internalID: 6642402332009521842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic_29
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 959
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74f165011f7ff53f0800000000000000
+      internalID: -909735984972292281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic_30
+      rect:
+        serializedVersion: 2
+        x: 1382
+        y: 967
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bf63869fd5749220800000000000000
+      internalID: 2491746097006079925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic_31
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 517
+        width: 699
+        height: 453
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23cb5016366c8d160800000000000000
+      internalID: 7050603346780339250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic_32
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 967
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60c5e7e09ba6938f0800000000000000
+      internalID: -560299335586259962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic_33
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 959
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99f162b8f7234ac40800000000000000
+      internalID: 5522594566439837593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic_34
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 964
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a8598dea53fe2650800000000000000
+      internalID: 6210168508048300196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic_35
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 961
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5251fc2930891e620800000000000000
+      internalID: 2801687584316527909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic_36
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 957
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 159031c8399a9fbc0800000000000000
+      internalID: -3748778763633882799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic_37
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 965
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a13788136ccd38b0800000000000000
+      internalID: -5170752071166119511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic_38
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 959
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fd85d0af6299b7c0800000000000000
+      internalID: -4055048981333045774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic_39
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 969
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dd41dc970797c1d0800000000000000
+      internalID: -3330527340465664557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic_40
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 927
+        width: 45
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfacfb4b85bd480e0800000000000000
+      internalID: -2268447138251814148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic_41
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 950
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0e34a8a29c6f38b0800000000000000
+      internalID: -5170294470047678963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic_42
+      rect:
+        serializedVersion: 2
+        x: 1042
+        y: 933
+        width: 35
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39768a6ae2f1182c0800000000000000
+      internalID: -4431226273130846317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic_43
+      rect:
+        serializedVersion: 2
+        x: 1416
+        y: 959
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ea7994ac4bbdce40800000000000000
+      internalID: 5678400643037493990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toxic_44
+      rect:
+        serializedVersion: 2
+        x: 1366
+        y: 889
+        width: 45
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40b8fe2c633a57730800000000000000
+      internalID: 3996279699955223300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Toxic_0: 38555356946100257
+      Toxic_1: 2690015934078801355
+      Toxic_10: -1926556078186716916
+      Toxic_11: 5261843555786262829
+      Toxic_12: 8790101876155808237
+      Toxic_13: 7736271341620637127
+      Toxic_14: -5245212260297463152
+      Toxic_15: -1092145026038765322
+      Toxic_16: -435925571904288117
+      Toxic_17: 5076525672847260770
+      Toxic_18: -782385540431085122
+      Toxic_19: 2595761416981350891
+      Toxic_2: 6149465465458963020
+      Toxic_20: -1139174751733799231
+      Toxic_21: 7335169087638038332
+      Toxic_22: -5474285388637834089
+      Toxic_23: 7986689547542586762
+      Toxic_24: 5937817566839569111
+      Toxic_25: 5197644117523863462
+      Toxic_26: -456204950995458501
+      Toxic_27: -1687232030250854456
+      Toxic_28: 6642402332009521842
+      Toxic_29: -909735984972292281
+      Toxic_3: 6527830667767894765
+      Toxic_30: 2491746097006079925
+      Toxic_31: 7050603346780339250
+      Toxic_32: -560299335586259962
+      Toxic_33: 5522594566439837593
+      Toxic_34: 6210168508048300196
+      Toxic_35: 2801687584316527909
+      Toxic_36: -3748778763633882799
+      Toxic_37: -5170752071166119511
+      Toxic_38: -4055048981333045774
+      Toxic_39: -3330527340465664557
+      Toxic_4: 6149630472226544955
+      Toxic_40: -2268447138251814148
+      Toxic_41: -5170294470047678963
+      Toxic_42: -4431226273130846317
+      Toxic_43: 5678400643037493990
+      Toxic_44: 3996279699955223300
+      Toxic_5: -6447889198967966323
+      Toxic_6: -4668645060956226896
+      Toxic_7: -7743696641031545771
+      Toxic_8: 1921019247782785346
+      Toxic_9: 4998390963498478196
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

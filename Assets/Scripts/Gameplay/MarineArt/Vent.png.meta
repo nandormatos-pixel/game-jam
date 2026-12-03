@@ -1,0 +1,3432 @@
+fileFormatVersion: 2
+guid: 5c818f193a416d24abc56c8422e4b157
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8829877476116926503
+    second: Vent_0
+  - first:
+      213: 6766086637672019885
+    second: Vent_1
+  - first:
+      213: -3701139553528684467
+    second: Vent_2
+  - first:
+      213: 3058283660116347370
+    second: Vent_3
+  - first:
+      213: -4326069729583068354
+    second: Vent_4
+  - first:
+      213: -8146699563911690215
+    second: Vent_5
+  - first:
+      213: -7656211489129267516
+    second: Vent_6
+  - first:
+      213: 8031835850302956184
+    second: Vent_7
+  - first:
+      213: -4530515923010391527
+    second: Vent_8
+  - first:
+      213: 6443084317093916861
+    second: Vent_9
+  - first:
+      213: -417323521810881744
+    second: Vent_10
+  - first:
+      213: 4521689566034730737
+    second: Vent_11
+  - first:
+      213: 1653516478590786918
+    second: Vent_12
+  - first:
+      213: 1121501353928701712
+    second: Vent_13
+  - first:
+      213: 1413161556142246924
+    second: Vent_14
+  - first:
+      213: 8983782934039306334
+    second: Vent_15
+  - first:
+      213: 5202978488243193588
+    second: Vent_16
+  - first:
+      213: 9009635207750734039
+    second: Vent_17
+  - first:
+      213: -6269494482374555565
+    second: Vent_18
+  - first:
+      213: -7650623187591577218
+    second: Vent_19
+  - first:
+      213: 741787959313411586
+    second: Vent_20
+  - first:
+      213: -1058029906405991660
+    second: Vent_21
+  - first:
+      213: -2318920967918677291
+    second: Vent_22
+  - first:
+      213: -8695211766175372739
+    second: Vent_23
+  - first:
+      213: -2583564364763309389
+    second: Vent_24
+  - first:
+      213: 6996524135494088792
+    second: Vent_25
+  - first:
+      213: 3642439779330710486
+    second: Vent_26
+  - first:
+      213: -4624600525362903592
+    second: Vent_27
+  - first:
+      213: 285115311186581264
+    second: Vent_28
+  - first:
+      213: -3336789518710426981
+    second: Vent_29
+  - first:
+      213: 8894946439079774878
+    second: Vent_30
+  - first:
+      213: 3354418405761239382
+    second: Vent_31
+  - first:
+      213: 6103864599424396686
+    second: Vent_32
+  - first:
+      213: -7558540982927371923
+    second: Vent_33
+  - first:
+      213: -1551061928225612908
+    second: Vent_34
+  - first:
+      213: -7707082912984203488
+    second: Vent_35
+  - first:
+      213: -5950912159282830801
+    second: Vent_36
+  - first:
+      213: -2047434045864519585
+    second: Vent_37
+  - first:
+      213: -1287950311663902603
+    second: Vent_38
+  - first:
+      213: 1322258450355306887
+    second: Vent_39
+  - first:
+      213: -7687679380000709490
+    second: Vent_40
+  - first:
+      213: 2728249459379144787
+    second: Vent_41
+  - first:
+      213: -7979877300870919737
+    second: Vent_42
+  - first:
+      213: -2661003488470984098
+    second: Vent_43
+  - first:
+      213: -1789657856705644605
+    second: Vent_44
+  - first:
+      213: 7110048635581583237
+    second: Vent_45
+  - first:
+      213: -5695908407284320060
+    second: Vent_46
+  - first:
+      213: -341041295339357655
+    second: Vent_47
+  - first:
+      213: 2679250804637031373
+    second: Vent_48
+  - first:
+      213: -9062744193567262882
+    second: Vent_49
+  - first:
+      213: 4494877850367898803
+    second: Vent_50
+  - first:
+      213: -5914274581405724078
+    second: Vent_51
+  - first:
+      213: 8051578630302935586
+    second: Vent_52
+  - first:
+      213: 1399987298958274280
+    second: Vent_53
+  - first:
+      213: 6176831365324314112
+    second: Vent_54
+  - first:
+      213: -8257140927197467959
+    second: Vent_55
+  - first:
+      213: 1166830088845473500
+    second: Vent_56
+  - first:
+      213: -3866098539493210716
+    second: Vent_57
+  - first:
+      213: 2548102612320898004
+    second: Vent_58
+  - first:
+      213: 5791977101506539227
+    second: Vent_59
+  - first:
+      213: 3230272006622794841
+    second: Vent_60
+  - first:
+      213: 4932821334201685806
+    second: Vent_61
+  - first:
+      213: -2424853718204216781
+    second: Vent_62
+  - first:
+      213: -6358541298518580975
+    second: Vent_63
+  - first:
+      213: 3916691319635218728
+    second: Vent_64
+  - first:
+      213: 6202682825049410061
+    second: Vent_65
+  - first:
+      213: -7286820601595778987
+    second: Vent_66
+  - first:
+      213: 8700737825341119898
+    second: Vent_67
+  - first:
+      213: -8587056115484286463
+    second: Vent_68
+  - first:
+      213: 8376560381302838211
+    second: Vent_69
+  - first:
+      213: -8567534842712864950
+    second: Vent_70
+  - first:
+      213: -8276626876660142987
+    second: Vent_71
+  - first:
+      213: 2692044934476829912
+    second: Vent_72
+  - first:
+      213: -1500696850120011462
+    second: Vent_73
+  - first:
+      213: -3348879917618188857
+    second: Vent_74
+  - first:
+      213: -5694991810402209325
+    second: Vent_75
+  - first:
+      213: -5483614296175839849
+    second: Vent_76
+  - first:
+      213: -5284313604763508343
+    second: Vent_77
+  - first:
+      213: -8958798440357614537
+    second: Vent_78
+  - first:
+      213: -4574485682007357291
+    second: Vent_79
+  - first:
+      213: -1239728400018241877
+    second: Vent_80
+  - first:
+      213: -905752505028490942
+    second: Vent_81
+  - first:
+      213: 4369160357982675740
+    second: Vent_82
+  - first:
+      213: 6637785259065229698
+    second: Vent_83
+  - first:
+      213: 2579306896556673990
+    second: Vent_84
+  - first:
+      213: -7647124371214934622
+    second: Vent_85
+  - first:
+      213: -4541263551834992144
+    second: Vent_86
+  - first:
+      213: 2864155567680105034
+    second: Vent_87
+  - first:
+      213: -1616932646340003981
+    second: Vent_88
+  - first:
+      213: 379728307275596131
+    second: Vent_89
+  - first:
+      213: -8123646102360924516
+    second: Vent_90
+  - first:
+      213: -5635993833433900979
+    second: Vent_91
+  - first:
+      213: 4121302787724390133
+    second: Vent_92
+  - first:
+      213: -2157603753521680325
+    second: Vent_93
+  - first:
+      213: -810070807780260679
+    second: Vent_94
+  - first:
+      213: 8730841050040933475
+    second: Vent_95
+  - first:
+      213: 6660110268167480731
+    second: Vent_96
+  - first:
+      213: 2561600180158471643
+    second: Vent_97
+  - first:
+      213: 2361007731906129463
+    second: Vent_98
+  - first:
+      213: 8521378986228601749
+    second: Vent_99
+  - first:
+      213: -6003214180025310100
+    second: Vent_100
+  - first:
+      213: 6326126992301846738
+    second: Vent_101
+  - first:
+      213: -276359085317802572
+    second: Vent_102
+  - first:
+      213: -8236420958575029441
+    second: Vent_103
+  - first:
+      213: -2233592560221598510
+    second: Vent_104
+  - first:
+      213: -681648851362510255
+    second: Vent_105
+  - first:
+      213: -8305093355942796517
+    second: Vent_106
+  - first:
+      213: 6813315290259592924
+    second: Vent_107
+  - first:
+      213: -8452461773284294423
+    second: Vent_108
+  - first:
+      213: 2515351119886182891
+    second: Vent_109
+  - first:
+      213: -984119123872803832
+    second: Vent_110
+  - first:
+      213: -7768979466098928831
+    second: Vent_111
+  - first:
+      213: -5453787179431607269
+    second: Vent_112
+  - first:
+      213: -2921574123671822654
+    second: Vent_113
+  - first:
+      213: -5249933437490576789
+    second: Vent_114
+  - first:
+      213: 1888073912254842526
+    second: Vent_115
+  - first:
+      213: 790855586084711002
+    second: Vent_116
+  - first:
+      213: 7855692793707791074
+    second: Vent_117
+  - first:
+      213: -2004805055434508840
+    second: Vent_118
+  - first:
+      213: -914295675767733184
+    second: Vent_119
+  - first:
+      213: -168030527946384019
+    second: Vent_120
+  - first:
+      213: 1444616368627614997
+    second: Vent_121
+  - first:
+      213: 4844531540078830654
+    second: Vent_122
+  - first:
+      213: -5827077456508275117
+    second: Vent_123
+  - first:
+      213: 5467783674436462272
+    second: Vent_124
+  - first:
+      213: 5148793953863626597
+    second: Vent_125
+  - first:
+      213: 9123382911249985908
+    second: Vent_126
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Vent_0
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 1119
+        width: 224
+        height: 177
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7201c2628c60a8a70800000000000000
+      internalID: 8829877476116926503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_1
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 1103
+        width: 268
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da735fdd2f7f5ed50800000000000000
+      internalID: 6766086637672019885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_2
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 1231
+        width: 29
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4066cf7f29e2acc0800000000000000
+      internalID: -3701139553528684467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_3
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 1263
+        width: 42
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae9cd9f09c4317a20800000000000000
+      internalID: 3058283660116347370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_4
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 349
+        width: 536
+        height: 947
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3b81ae5086b6f3c0800000000000000
+      internalID: -4326069729583068354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_5
+      rect:
+        serializedVersion: 2
+        x: 998
+        y: 1255
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 918c631e8eb11fe80800000000000000
+      internalID: -8146699563911690215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_6
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 1247
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ce7f29073cafb590800000000000000
+      internalID: -7656211489129267516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_7
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 1199
+        width: 119
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8922e8fb620d67f60800000000000000
+      internalID: 8031835850302956184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_8
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 1215
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 912f6bf85cf5021c0800000000000000
+      internalID: -4530515923010391527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_9
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 1122
+        width: 11
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db0f54aac0f6a6950800000000000000
+      internalID: 6443084317093916861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_10
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 1135
+        width: 29
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0332c0ec77e553af0800000000000000
+      internalID: -417323521810881744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_11
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 1157
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fe171014b440ce30800000000000000
+      internalID: 4521689566034730737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_12
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 1135
+        width: 64
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66d98a00a7872f610800000000000000
+      internalID: 1653516478590786918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_13
+      rect:
+        serializedVersion: 2
+        x: 1019
+        y: 1111
+        width: 53
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0173a081a8f509f00800000000000000
+      internalID: 1121501353928701712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_14
+      rect:
+        serializedVersion: 2
+        x: 1132
+        y: 1157
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0cc814b2fe8c9310800000000000000
+      internalID: 1413161556142246924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_15
+      rect:
+        serializedVersion: 2
+        x: 1156
+        y: 1158
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5021aafafeccac70800000000000000
+      internalID: 8983782934039306334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_16
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 1117
+        width: 17
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f60cb55e51b43840800000000000000
+      internalID: 5202978488243193588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_17
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 1141
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d0d5d18c77a80d70800000000000000
+      internalID: 9009635207750734039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_18
+      rect:
+        serializedVersion: 2
+        x: 581
+        y: 1127
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3580bc84cf74ef8a0800000000000000
+      internalID: -6269494482374555565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_19
+      rect:
+        serializedVersion: 2
+        x: 1150
+        y: 1143
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e71cc31eeb683d590800000000000000
+      internalID: -7650623187591577218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_20
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 1123
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20ea985083c5b4a00800000000000000
+      internalID: 741787959313411586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_21
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 1123
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41b5ee2e76f1151f0800000000000000
+      internalID: -1058029906405991660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_22
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 1057
+        width: 64
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d290057aa981dfd0800000000000000
+      internalID: -2318920967918677291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_23
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 1119
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3ae156c7f6645780800000000000000
+      internalID: -8695211766175372739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_24
+      rect:
+        serializedVersion: 2
+        x: 1019
+        y: 1103
+        width: 19
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3badce706e5552cd0800000000000000
+      internalID: -2583564364763309389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_25
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1087
+        width: 30
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 858729ec1a5a81160800000000000000
+      internalID: 6996524135494088792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_26
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 1083
+        width: 34
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6db52ca4eab8c8230800000000000000
+      internalID: 3642439779330710486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_27
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 1089
+        width: 13
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d5c8a9035e12dfb0800000000000000
+      internalID: -4624600525362903592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_28
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 1087
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0171d4b6ddee4f300800000000000000
+      internalID: 285115311186581264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_29
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 1087
+        width: 16
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b92b40f9c9751b1d0800000000000000
+      internalID: -3336789518710426981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_30
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 1103
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9ac97da8a2317b70800000000000000
+      internalID: 8894946439079774878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_31
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 1021
+        width: 35
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6594e6f74c94d8e20800000000000000
+      internalID: 3354418405761239382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_32
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 1005
+        width: 34
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8de5c5738845b450800000000000000
+      internalID: 6103864599424396686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_33
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 576
+        height: 1086
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d61d16cd50baa1790800000000000000
+      internalID: -7558540982927371923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_34
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 1076
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49bda77e465897ae0800000000000000
+      internalID: -1551061928225612908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_35
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 1081
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02ff71dace0fa0590800000000000000
+      internalID: -7707082912984203488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_36
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 1085
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f22e460abec1a6da0800000000000000
+      internalID: -5950912159282830801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_37
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 1079
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f585433459d0693e0800000000000000
+      internalID: -2047434045864519585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_38
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 1061
+        width: 49
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5706be0f308402ee0800000000000000
+      internalID: -1287950311663902603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_39
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 963
+        width: 60
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 781cfa21e0b995210800000000000000
+      internalID: 1322258450355306887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_40
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 1025
+        width: 38
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8466ffb550ef4590800000000000000
+      internalID: -7687679380000709490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_41
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 1047
+        width: 26
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35802fcad60bcd520800000000000000
+      internalID: 2728249459379144787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_42
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 1062
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c9c262cfd7c14190800000000000000
+      internalID: -7979877300870919737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_43
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 1073
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5a9c930d67321bd0800000000000000
+      internalID: -2661003488470984098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_44
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 1029
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c7b29d49abd927e0800000000000000
+      internalID: -1789657856705644605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_45
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 1039
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58f479b3097fba260800000000000000
+      internalID: 7110048635581583237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_46
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 1039
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c838a65b7114f0b0800000000000000
+      internalID: -5695908407284320060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_47
+      rect:
+        serializedVersion: 2
+        x: 1162
+        y: 917
+        width: 37
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92afe81bfb0644bf0800000000000000
+      internalID: -341041295339357655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_48
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 901
+        width: 82
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcbd19a596c9e2520800000000000000
+      internalID: 2679250804637031373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_49
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 927
+        width: 34
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5770342c2aaa3280800000000000000
+      internalID: -9062744193567262882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_50
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 975
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b433fb0793016e30800000000000000
+      internalID: 4494877850367898803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_51
+      rect:
+        serializedVersion: 2
+        x: 1108
+        y: 961
+        width: 21
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25290377a964ceda0800000000000000
+      internalID: -5914274581405724078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_52
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 759
+        width: 58
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22a255cea14fcbf60800000000000000
+      internalID: 8051578630302935586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_53
+      rect:
+        serializedVersion: 2
+        x: 1156
+        y: 817
+        width: 36
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ee677ce701cd6310800000000000000
+      internalID: 1399987298958274280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_54
+      rect:
+        serializedVersion: 2
+        x: 1191
+        y: 865
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00695a7866388b550800000000000000
+      internalID: 6176831365324314112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_55
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 719
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ca2e0e231eb86d80800000000000000
+      internalID: -8257140927197467959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_56
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 721
+        width: 26
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd63fde98c9613010800000000000000
+      internalID: 1166830088845473500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_57
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 639
+        width: 54
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a5c9de9cdbd85ac0800000000000000
+      internalID: -3866098539493210716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_58
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 679
+        width: 66
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dbc1a253ddac5320800000000000000
+      internalID: 2548102612320898004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_59
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 655
+        width: 25
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bde6e729c7c316050800000000000000
+      internalID: 5791977101506539227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_60
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 557
+        width: 50
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 954d3aa764b34dc20800000000000000
+      internalID: 3230272006622794841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_61
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 645
+        width: 29
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e275f854ed6e47440800000000000000
+      internalID: 4932821334201685806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_62
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 655
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33a07260460395ed0800000000000000
+      internalID: -2424853718204216781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_63
+      rect:
+        serializedVersion: 2
+        x: 1118
+        y: 647
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1112624c06ce1c7a0800000000000000
+      internalID: -6358541298518580975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_64
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 639
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82196b1f002ea5630800000000000000
+      internalID: 3916691319635218728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_65
+      rect:
+        serializedVersion: 2
+        x: 873
+        y: 561
+        width: 68
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0a8c798a2b541650800000000000000
+      internalID: 6202682825049410061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_66
+      rect:
+        serializedVersion: 2
+        x: 1002
+        y: 631
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 558a2e3254300ea90800000000000000
+      internalID: -7286820601595778987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_67
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 615
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9d134324fa3fb870800000000000000
+      internalID: 8700737825341119898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_68
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 619
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 102a63a85f5a4d880800000000000000
+      internalID: -8587056115484286463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_69
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 581
+        width: 43
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c39a2f29458f3470800000000000000
+      internalID: 8376560381302838211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_70
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 587
+        width: 66
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a47415b04700a1980800000000000000
+      internalID: -8567534842712864950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_71
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 575
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57ca83605b3832d80800000000000000
+      internalID: -8276626876660142987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_72
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 571
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d491e6da901c5520800000000000000
+      internalID: 2692044934476829912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_73
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 583
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a319c057a247c2be0800000000000000
+      internalID: -1500696850120011462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_74
+      rect:
+        serializedVersion: 2
+        x: 761
+        y: 577
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cdade245736681d0800000000000000
+      internalID: -3348879917618188857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_75
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 583
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d1b73e2f1357f0b0800000000000000
+      internalID: -5694991810402209325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_76
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 573
+        width: 11
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7957f2fd9d946e3b0800000000000000
+      internalID: -5483614296175839849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_77
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 577
+        width: 31
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 981ae4226c85aa6b0800000000000000
+      internalID: -5284313604763508343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_78
+      rect:
+        serializedVersion: 2
+        x: 968
+        y: 579
+        width: 19
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73c2924c844fba380800000000000000
+      internalID: -8958798440357614537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_79
+      rect:
+        serializedVersion: 2
+        x: 634
+        y: 523
+        width: 33
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59847d542892480c0800000000000000
+      internalID: -4574485682007357291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_80
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 549
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba603faa6999bcee0800000000000000
+      internalID: -1239728400018241877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_81
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 559
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2494b5345ee1e63f0800000000000000
+      internalID: -905752505028490942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_82
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 497
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c13a640623062ac30800000000000000
+      internalID: 4369160357982675740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_83
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 467
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28148ed46862e1c50800000000000000
+      internalID: 6637785259065229698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_84
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 481
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cbc9f7e4f98bc320800000000000000
+      internalID: 2579306896556673990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_85
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 479
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ad508c86e4ffd590800000000000000
+      internalID: -7647124371214934622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_86
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 477
+        width: 40
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f152793cd03af0c0800000000000000
+      internalID: -4541263551834992144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_87
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 429
+        width: 43
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4aa70950568fb720800000000000000
+      internalID: 2864155567680105034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_88
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 503
+        width: 31
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 377fb2533508f89e0800000000000000
+      internalID: -1616932646340003981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_89
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 417
+        width: 91
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 361825232e0154500800000000000000
+      internalID: 379728307275596131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_90
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 0
+        width: 583
+        height: 530
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9e5acb29e2034f80800000000000000
+      internalID: -8123646102360924516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_91
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 519
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4851e1287de8c1b0800000000000000
+      internalID: -5635993833433900979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_92
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 495
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fea322cc0fc13930800000000000000
+      internalID: 4121302787724390133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_93
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 461
+        width: 52
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b307a4151d6ae02e0800000000000000
+      internalID: -2157603753521680325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_94
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 527
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b4085b64ec02c4f0800000000000000
+      internalID: -810070807780260679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_95
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 455
+        width: 88
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36c96125dad2a2970800000000000000
+      internalID: 8730841050040933475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_96
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 508
+        width: 20
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b95ed0b80077d6c50800000000000000
+      internalID: 6660110268167480731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_97
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 529
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdd1ceabac1ac8320800000000000000
+      internalID: 2561600180158471643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_98
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 523
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73e2734e50cf3c020800000000000000
+      internalID: 2361007731906129463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_99
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 527
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59352ae2a05024670800000000000000
+      internalID: 8521378986228601749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_100
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 439
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c64e009728c40bca0800000000000000
+      internalID: -6003214180025310100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_101
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 421
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d079247bfaeac750800000000000000
+      internalID: 6326126992301846738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_102
+      rect:
+        serializedVersion: 2
+        x: 717
+        y: 407
+        width: 23
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b53e2940ec2a2cf0800000000000000
+      internalID: -276359085317802572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_103
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 399
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f339d8fc6ca52bd80800000000000000
+      internalID: -8236420958575029441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_104
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 391
+        width: 33
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dc490b866fa001e0800000000000000
+      internalID: -2233592560221598510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_105
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 393
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15a0cf03bfb4a86f0800000000000000
+      internalID: -681648851362510255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_106
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 223
+        width: 44
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b13a29458916ebc80800000000000000
+      internalID: -8305093355942796517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_107
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 317
+        width: 29
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd619a27822cd8e50800000000000000
+      internalID: 6813315290259592924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_108
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 377
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e042dddcc2d2ba80800000000000000
+      internalID: -8452461773284294423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_109
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 341
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be96232448258e220800000000000000
+      internalID: 2515351119886182891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_110
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 297
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80494e4fed4b752f0800000000000000
+      internalID: -984119123872803832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_111
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 302
+        width: 32
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1439edf565a0f2490800000000000000
+      internalID: -7768979466098928831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_112
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 267
+        width: 20
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b144669a4714054b0800000000000000
+      internalID: -5453787179431607269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_113
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 241
+        width: 7
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ce519d40db7477d0800000000000000
+      internalID: -2921574123671822654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_114
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 245
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b62cdeb9a5d7427b0800000000000000
+      internalID: -5249933437490576789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_115
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 230
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e96c1a14839c33a10800000000000000
+      internalID: 1888073912254842526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_116
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 167
+        width: 60
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5a663527fea9fa00800000000000000
+      internalID: 790855586084711002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_117
+      rect:
+        serializedVersion: 2
+        x: 1075
+        y: 245
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e28c8189f6050d60800000000000000
+      internalID: 7855692793707791074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_118
+      rect:
+        serializedVersion: 2
+        x: 1075
+        y: 217
+        width: 30
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d53bea8c608d24e0800000000000000
+      internalID: -2004805055434508840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_119
+      rect:
+        serializedVersion: 2
+        x: 1081
+        y: 253
+        width: 34
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04440325de4cf43f0800000000000000
+      internalID: -914295675767733184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_120
+      rect:
+        serializedVersion: 2
+        x: 1150
+        y: 237
+        width: 36
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6d955600290badf0800000000000000
+      internalID: -168030527946384019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_121
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 121
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51583c0feee4c0410800000000000000
+      internalID: 1444616368627614997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_122
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 111
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e34239da4cb3b3340800000000000000
+      internalID: 4844531540078830654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_123
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 77
+        width: 38
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 356332e2def022fa0800000000000000
+      internalID: -5827077456508275117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_124
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 127
+        width: 16
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c62777484871eb40800000000000000
+      internalID: 5467783674436462272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_125
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 181
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56f68b152d0347740800000000000000
+      internalID: 5148793953863626597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vent_126
+      rect:
+        serializedVersion: 2
+        x: 1134
+        y: 117
+        width: 50
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 471bce68b64cc9e70800000000000000
+      internalID: 9123382911249985908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Vent_0: 8829877476116926503
+      Vent_1: 6766086637672019885
+      Vent_10: -417323521810881744
+      Vent_100: -6003214180025310100
+      Vent_101: 6326126992301846738
+      Vent_102: -276359085317802572
+      Vent_103: -8236420958575029441
+      Vent_104: -2233592560221598510
+      Vent_105: -681648851362510255
+      Vent_106: -8305093355942796517
+      Vent_107: 6813315290259592924
+      Vent_108: -8452461773284294423
+      Vent_109: 2515351119886182891
+      Vent_11: 4521689566034730737
+      Vent_110: -984119123872803832
+      Vent_111: -7768979466098928831
+      Vent_112: -5453787179431607269
+      Vent_113: -2921574123671822654
+      Vent_114: -5249933437490576789
+      Vent_115: 1888073912254842526
+      Vent_116: 790855586084711002
+      Vent_117: 7855692793707791074
+      Vent_118: -2004805055434508840
+      Vent_119: -914295675767733184
+      Vent_12: 1653516478590786918
+      Vent_120: -168030527946384019
+      Vent_121: 1444616368627614997
+      Vent_122: 4844531540078830654
+      Vent_123: -5827077456508275117
+      Vent_124: 5467783674436462272
+      Vent_125: 5148793953863626597
+      Vent_126: 9123382911249985908
+      Vent_13: 1121501353928701712
+      Vent_14: 1413161556142246924
+      Vent_15: 8983782934039306334
+      Vent_16: 5202978488243193588
+      Vent_17: 9009635207750734039
+      Vent_18: -6269494482374555565
+      Vent_19: -7650623187591577218
+      Vent_2: -3701139553528684467
+      Vent_20: 741787959313411586
+      Vent_21: -1058029906405991660
+      Vent_22: -2318920967918677291
+      Vent_23: -8695211766175372739
+      Vent_24: -2583564364763309389
+      Vent_25: 6996524135494088792
+      Vent_26: 3642439779330710486
+      Vent_27: -4624600525362903592
+      Vent_28: 285115311186581264
+      Vent_29: -3336789518710426981
+      Vent_3: 3058283660116347370
+      Vent_30: 8894946439079774878
+      Vent_31: 3354418405761239382
+      Vent_32: 6103864599424396686
+      Vent_33: -7558540982927371923
+      Vent_34: -1551061928225612908
+      Vent_35: -7707082912984203488
+      Vent_36: -5950912159282830801
+      Vent_37: -2047434045864519585
+      Vent_38: -1287950311663902603
+      Vent_39: 1322258450355306887
+      Vent_4: -4326069729583068354
+      Vent_40: -7687679380000709490
+      Vent_41: 2728249459379144787
+      Vent_42: -7979877300870919737
+      Vent_43: -2661003488470984098
+      Vent_44: -1789657856705644605
+      Vent_45: 7110048635581583237
+      Vent_46: -5695908407284320060
+      Vent_47: -341041295339357655
+      Vent_48: 2679250804637031373
+      Vent_49: -9062744193567262882
+      Vent_5: -8146699563911690215
+      Vent_50: 4494877850367898803
+      Vent_51: -5914274581405724078
+      Vent_52: 8051578630302935586
+      Vent_53: 1399987298958274280
+      Vent_54: 6176831365324314112
+      Vent_55: -8257140927197467959
+      Vent_56: 1166830088845473500
+      Vent_57: -3866098539493210716
+      Vent_58: 2548102612320898004
+      Vent_59: 5791977101506539227
+      Vent_6: -7656211489129267516
+      Vent_60: 3230272006622794841
+      Vent_61: 4932821334201685806
+      Vent_62: -2424853718204216781
+      Vent_63: -6358541298518580975
+      Vent_64: 3916691319635218728
+      Vent_65: 6202682825049410061
+      Vent_66: -7286820601595778987
+      Vent_67: 8700737825341119898
+      Vent_68: -8587056115484286463
+      Vent_69: 8376560381302838211
+      Vent_7: 8031835850302956184
+      Vent_70: -8567534842712864950
+      Vent_71: -8276626876660142987
+      Vent_72: 2692044934476829912
+      Vent_73: -1500696850120011462
+      Vent_74: -3348879917618188857
+      Vent_75: -5694991810402209325
+      Vent_76: -5483614296175839849
+      Vent_77: -5284313604763508343
+      Vent_78: -8958798440357614537
+      Vent_79: -4574485682007357291
+      Vent_8: -4530515923010391527
+      Vent_80: -1239728400018241877
+      Vent_81: -905752505028490942
+      Vent_82: 4369160357982675740
+      Vent_83: 6637785259065229698
+      Vent_84: 2579306896556673990
+      Vent_85: -7647124371214934622
+      Vent_86: -4541263551834992144
+      Vent_87: 2864155567680105034
+      Vent_88: -1616932646340003981
+      Vent_89: 379728307275596131
+      Vent_9: 6443084317093916861
+      Vent_90: -8123646102360924516
+      Vent_91: -5635993833433900979
+      Vent_92: 4121302787724390133
+      Vent_93: -2157603753521680325
+      Vent_94: -810070807780260679
+      Vent_95: 8730841050040933475
+      Vent_96: 6660110268167480731
+      Vent_97: 2561600180158471643
+      Vent_98: 2361007731906129463
+      Vent_99: 8521378986228601749
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

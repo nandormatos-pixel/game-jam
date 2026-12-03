@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 16e0bc0ff3179314586cc345a9d90e2d, type: 3}
+  m_Name: Repair
+  m_EditorClassIdentifier: Assembly-CSharp::ODS14.Gameplay.UpgradeDefinition
+  displayName: "Reparaci\xF3n"
+  effect: 4
+  tiers:
+  - increase: 20
+    cost:
+    - resource: {fileID: 11400000, guid: 011884bef8b8da74885dfee5e79a9285, type: 2}
+      quantity: 2
+  - increase: 20
+    cost:
+    - resource: {fileID: 11400000, guid: 011884bef8b8da74885dfee5e79a9285, type: 2}
+      quantity: 3
+  - increase: 30
+    cost:
+    - resource: {fileID: 11400000, guid: 011884bef8b8da74885dfee5e79a9285, type: 2}
+      quantity: 4

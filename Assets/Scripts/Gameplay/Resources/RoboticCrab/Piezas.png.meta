@@ -1,0 +1,976 @@
+fileFormatVersion: 2
+guid: 9dd44cc86c985d4e882253be8e95dfe4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5625279302000000000
+    second: p1_body
+  - first:
+      213: 5625279302000000001
+    second: p1_arm0
+  - first:
+      213: 5625279302000000002
+    second: p1_claw0
+  - first:
+      213: 5625279302000000003
+    second: p1_arm1
+  - first:
+      213: 5625279302000000004
+    second: p1_claw1
+  - first:
+      213: 5625279302000000005
+    second: p1_leg0
+  - first:
+      213: 5625279302000000006
+    second: p1_foot0
+  - first:
+      213: 5625279302000000007
+    second: p1_leg1
+  - first:
+      213: 5625279302000000008
+    second: p1_foot1
+  - first:
+      213: 5625279302000000009
+    second: p1_leg2
+  - first:
+      213: 5625279302000000010
+    second: p1_foot2
+  - first:
+      213: 5625279302000000011
+    second: p1_leg3
+  - first:
+      213: 5625279302000000012
+    second: p1_foot3
+  - first:
+      213: 5625279302000000013
+    second: p2_body
+  - first:
+      213: 5625279302000000014
+    second: p2_arm0
+  - first:
+      213: 5625279302000000015
+    second: p2_claw0
+  - first:
+      213: 5625279302000000016
+    second: p2_arm1
+  - first:
+      213: 5625279302000000017
+    second: p2_claw1
+  - first:
+      213: 5625279302000000018
+    second: p2_leg0
+  - first:
+      213: 5625279302000000019
+    second: p2_foot0
+  - first:
+      213: 5625279302000000020
+    second: p2_leg1
+  - first:
+      213: 5625279302000000021
+    second: p2_foot1
+  - first:
+      213: 5625279302000000022
+    second: p2_leg2
+  - first:
+      213: 5625279302000000023
+    second: p2_foot2
+  - first:
+      213: 5625279302000000024
+    second: p2_leg3
+  - first:
+      213: 5625279302000000025
+    second: p2_foot3
+  - first:
+      213: 5625279302000000026
+    second: p3_body
+  - first:
+      213: 5625279302000000027
+    second: p3_arm0
+  - first:
+      213: 5625279302000000028
+    second: p3_claw0
+  - first:
+      213: 5625279302000000029
+    second: p3_arm1
+  - first:
+      213: 5625279302000000030
+    second: p3_claw1
+  - first:
+      213: 5625279302000000031
+    second: p3_leg0
+  - first:
+      213: 5625279302000000032
+    second: p3_foot0
+  - first:
+      213: 5625279302000000033
+    second: p3_leg1
+  - first:
+      213: 5625279302000000034
+    second: p3_foot1
+  - first:
+      213: 5625279302000000035
+    second: p3_leg2
+  - first:
+      213: 5625279302000000036
+    second: p3_foot2
+  - first:
+      213: 5625279302000000037
+    second: p3_leg3
+  - first:
+      213: 5625279302000000038
+    second: p3_foot3
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    enableMipMap: 0
+    sRGBTexture: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  spriteMode: 2
+  spriteMeshType: 1
+  spritePixelsToUnits: 96
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  textureType: 8
+  textureShape: 1
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    textureFormat: -1
+    textureCompression: 0
+    overridden: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: p1_body
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 518
+        width: 433
+        height: 287
+      alignment: 9
+      pivot: {x: 0.47806005, y: 0.50522648}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c621325ff0dc5fc0b07affa1bde5a57c
+      internalID: 5625279302000000000
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p1_arm0
+      rect:
+        serializedVersion: 2
+        x: 899
+        y: 139
+        width: 110
+        height: 130
+      alignment: 9
+      pivot: {x: 0.48181818, y: 0.30000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f8ae99b8ff65e2aa1af4040d2d201ff
+      internalID: 5625279302000000001
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p1_claw0
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 281
+        width: 100
+        height: 230
+      alignment: 9
+      pivot: {x: 0.55000000, y: 0.13043478}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35db03717c855d66b93dadbb2a48b00c
+      internalID: 5625279302000000002
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p1_arm1
+      rect:
+        serializedVersion: 2
+        x: 1015
+        y: 143
+        width: 94
+        height: 126
+      alignment: 9
+      pivot: {x: 0.53191489, y: 0.26984127}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e25ef962efb56f499ca545403439b1c
+      internalID: 5625279302000000003
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p1_claw1
+      rect:
+        serializedVersion: 2
+        x: 1318
+        y: 559
+        width: 91
+        height: 246
+      alignment: 9
+      pivot: {x: 0.51648352, y: 0.14634146}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc4df871c5b75922ae00d58a4bf794e5
+      internalID: 5625279302000000004
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p1_leg0
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 112
+        width: 118
+        height: 157
+      alignment: 9
+      pivot: {x: 0.68644068, y: 0.17834395}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e9c540048675f2db70c022940007efc
+      internalID: 5625279302000000005
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p1_foot0
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 168
+        width: 61
+        height: 101
+      alignment: 9
+      pivot: {x: 0.40983607, y: 0.16831683}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80205308b3d9580e8a2d73ee91f7119b
+      internalID: 5625279302000000006
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p1_leg1
+      rect:
+        serializedVersion: 2
+        x: 1239
+        y: 350
+        width: 149
+        height: 161
+      alignment: 9
+      pivot: {x: 0.24161074, y: 0.18012422}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed14f8ac9f415a7f98b4782715ca7d70
+      internalID: 5625279302000000007
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p1_foot1
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 4
+        width: 59
+        height: 100
+      alignment: 9
+      pivot: {x: 0.57627119, y: 0.17000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bf31b9c2eb65b8aaf7eb829a3194086
+      internalID: 5625279302000000008
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p1_leg2
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 348
+        width: 150
+        height: 163
+      alignment: 9
+      pivot: {x: 0.77333333, y: 0.18404908}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca0431978bf758fd839a7b6c02104dd7
+      internalID: 5625279302000000009
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p1_foot2
+      rect:
+        serializedVersion: 2
+        x: 1387
+        y: 168
+        width: 59
+        height: 101
+      alignment: 9
+      pivot: {x: 0.44067797, y: 0.17821782}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b2f88b57a8d51879ce201280a435702
+      internalID: 5625279302000000010
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p1_leg3
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 111
+        width: 122
+        height: 158
+      alignment: 9
+      pivot: {x: 0.31147541, y: 0.18354430}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4d2377abcc5519eb4adccc4678cdbfd
+      internalID: 5625279302000000011
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p1_foot3
+      rect:
+        serializedVersion: 2
+        x: 1452
+        y: 168
+        width: 61
+        height: 101
+      alignment: 9
+      pivot: {x: 0.57377049, y: 0.16831683}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41d4e228f91b52b0b81e747d84a7031c
+      internalID: 5625279302000000012
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p2_body
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 518
+        width: 430
+        height: 287
+      alignment: 9
+      pivot: {x: 0.48837209, y: 0.49825784}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1688133e05c9531180c70bba56eafebd
+      internalID: 5625279302000000013
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p2_arm0
+      rect:
+        serializedVersion: 2
+        x: 775
+        y: 132
+        width: 118
+        height: 137
+      alignment: 9
+      pivot: {x: 0.49152542, y: 0.32116788}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fb030e3997f5ad4ab4a62cc7a88dd61
+      internalID: 5625279302000000014
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p2_claw0
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 287
+        width: 105
+        height: 224
+      alignment: 9
+      pivot: {x: 0.57142857, y: 0.12946429}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9c9fc945aae5538ab9c5267d3051b3b
+      internalID: 5625279302000000015
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p2_arm1
+      rect:
+        serializedVersion: 2
+        x: 1115
+        y: 143
+        width: 95
+        height: 126
+      alignment: 9
+      pivot: {x: 0.55789474, y: 0.26984127}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d27eb3d5896d5451ad47298b587c59a4
+      internalID: 5625279302000000016
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p2_claw1
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 275
+        width: 99
+        height: 236
+      alignment: 9
+      pivot: {x: 0.51515152, y: 0.13559322}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78fe7caa56d25e10b4ff385d97a1f23a
+      internalID: 5625279302000000017
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p2_leg0
+      rect:
+        serializedVersion: 2
+        x: 1394
+        y: 351
+        width: 119
+        height: 160
+      alignment: 9
+      pivot: {x: 0.65546218, y: 0.18125000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70ea65441ddb5b91b325736733366098
+      internalID: 5625279302000000018
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p2_foot0
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 9
+        width: 62
+        height: 95
+      alignment: 9
+      pivot: {x: 0.40322581, y: 0.15789474}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 628d0716e9de5358be9649b319897960
+      internalID: 5625279302000000019
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p2_leg1
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 344
+        width: 146
+        height: 167
+      alignment: 9
+      pivot: {x: 0.25342466, y: 0.17365269}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de9dafb56612559ea2af7ee45931a133
+      internalID: 5625279302000000020
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p2_foot1
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 9
+        width: 60
+        height: 95
+      alignment: 9
+      pivot: {x: 0.58333333, y: 0.15789474}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02364e649f215731b00bdd185ee257e6
+      internalID: 5625279302000000021
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p2_leg2
+      rect:
+        serializedVersion: 2
+        x: 758
+        y: 346
+        width: 158
+        height: 165
+      alignment: 9
+      pivot: {x: 0.74683544, y: 0.18181818}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e0c007471a1555ea9f071dc0ae4821f
+      internalID: 5625279302000000022
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p2_foot2
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 9
+        width: 56
+        height: 95
+      alignment: 9
+      pivot: {x: 0.41071429, y: 0.15789474}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0cb44cae1205e758408e5cd5e0ad3ce
+      internalID: 5625279302000000023
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p2_leg3
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 110
+        width: 123
+        height: 159
+      alignment: 9
+      pivot: {x: 0.33333333, y: 0.18238994}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b807bb84f9457438ff1094462a37419
+      internalID: 5625279302000000024
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p2_foot3
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 9
+        width: 61
+        height: 95
+      alignment: 9
+      pivot: {x: 0.59016393, y: 0.15789474}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43e46edb05705d76a5830c2678441a7c
+      internalID: 5625279302000000025
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p3_body
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 517
+        width: 433
+        height: 288
+      alignment: 9
+      pivot: {x: 0.48498845, y: 0.48611111}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f957b9ba2ada519cb4c05285f8ff58d0
+      internalID: 5625279302000000026
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p3_arm0
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 121
+        width: 133
+        height: 148
+      alignment: 9
+      pivot: {x: 0.48120301, y: 0.33783784}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b2dc3cbf6d85bfe955119d625998537
+      internalID: 5625279302000000027
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p3_claw0
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 284
+        width: 107
+        height: 227
+      alignment: 9
+      pivot: {x: 0.57943925, y: 0.13215859}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5041bdee59695cb1a2cc7bf9f120a79c
+      internalID: 5625279302000000028
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p3_arm1
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 143
+        width: 98
+        height: 126
+      alignment: 9
+      pivot: {x: 0.52040816, y: 0.28571429}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c27668babaa954b7b5d931678c9a1b0c
+      internalID: 5625279302000000029
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p3_claw1
+      rect:
+        serializedVersion: 2
+        x: 1415
+        y: 565
+        width: 114
+        height: 240
+      alignment: 9
+      pivot: {x: 0.49122807, y: 0.17083333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c07104572d805b60994f262ba223fca3
+      internalID: 5625279302000000030
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p3_leg0
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 110
+        width: 117
+        height: 159
+      alignment: 9
+      pivot: {x: 0.64957265, y: 0.16981132}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57b7cccdab2f5bb3abca0b9702baa503
+      internalID: 5625279302000000031
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p3_foot0
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 8
+        width: 60
+        height: 96
+      alignment: 9
+      pivot: {x: 0.36666667, y: 0.14583333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b02d143be82b5e8fbeeb60a2b11dae43
+      internalID: 5625279302000000032
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p3_leg1
+      rect:
+        serializedVersion: 2
+        x: 1078
+        y: 348
+        width: 155
+        height: 163
+      alignment: 9
+      pivot: {x: 0.26451613, y: 0.17177914}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20f3d42d5de158e6a3fd424cf8b3035e
+      internalID: 5625279302000000033
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p3_foot1
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 9
+        width: 55
+        height: 95
+      alignment: 9
+      pivot: {x: 0.58181818, y: 0.14736842}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e24efc434345ab38357a6c52d10edde
+      internalID: 5625279302000000034
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p3_leg2
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 342
+        width: 161
+        height: 169
+      alignment: 9
+      pivot: {x: 0.72049689, y: 0.16568047}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dcd71921a1859d993edab46db8a35df
+      internalID: 5625279302000000035
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p3_foot2
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 10
+        width: 57
+        height: 94
+      alignment: 9
+      pivot: {x: 0.35087719, y: 0.14893617}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e614bd2b7a35f63996ddb4b540b421b
+      internalID: 5625279302000000036
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p3_leg3
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 113
+        width: 122
+        height: 156
+      alignment: 9
+      pivot: {x: 0.33606557, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fe6db41d06e573a9f6c4ab65a93caf7
+      internalID: 5625279302000000037
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p3_foot3
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 10
+        width: 62
+        height: 94
+      alignment: 9
+      pivot: {x: 0.58064516, y: 0.14893617}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e06634f7878d5f2d9fbeacc835949199
+      internalID: 5625279302000000038
+      vertices: []
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    secondaryTextures: []
+    nameFileIdTable:
+      p1_body: 5625279302000000000
+      p1_arm0: 5625279302000000001
+      p1_claw0: 5625279302000000002
+      p1_arm1: 5625279302000000003
+      p1_claw1: 5625279302000000004
+      p1_leg0: 5625279302000000005
+      p1_foot0: 5625279302000000006
+      p1_leg1: 5625279302000000007
+      p1_foot1: 5625279302000000008
+      p1_leg2: 5625279302000000009
+      p1_foot2: 5625279302000000010
+      p1_leg3: 5625279302000000011
+      p1_foot3: 5625279302000000012
+      p2_body: 5625279302000000013
+      p2_arm0: 5625279302000000014
+      p2_claw0: 5625279302000000015
+      p2_arm1: 5625279302000000016
+      p2_claw1: 5625279302000000017
+      p2_leg0: 5625279302000000018
+      p2_foot0: 5625279302000000019
+      p2_leg1: 5625279302000000020
+      p2_foot1: 5625279302000000021
+      p2_leg2: 5625279302000000022
+      p2_foot2: 5625279302000000023
+      p2_leg3: 5625279302000000024
+      p2_foot3: 5625279302000000025
+      p3_body: 5625279302000000026
+      p3_arm0: 5625279302000000027
+      p3_claw0: 5625279302000000028
+      p3_arm1: 5625279302000000029
+      p3_claw1: 5625279302000000030
+      p3_leg0: 5625279302000000031
+      p3_foot0: 5625279302000000032
+      p3_leg1: 5625279302000000033
+      p3_foot1: 5625279302000000034
+      p3_leg2: 5625279302000000035
+      p3_foot2: 5625279302000000036
+      p3_leg3: 5625279302000000037
+      p3_foot3: 5625279302000000038

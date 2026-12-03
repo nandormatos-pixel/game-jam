@@ -1,0 +1,92 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 856a21a1cb49566aa59296dd85339f9d, type: 3}
+  m_Name: Ajustes
+  m_EditorClassIdentifier: Assembly-CSharp::ODS14.Gameplay.RoboticCrabTuning
+  phases:
+  - body: {fileID: 5625279302000000000, guid: 9dd44cc86c985d4e882253be8e95dfe4, type: 3}
+    arms:
+    - {fileID: 5625279302000000001, guid: 9dd44cc86c985d4e882253be8e95dfe4, type: 3}
+    - {fileID: 5625279302000000003, guid: 9dd44cc86c985d4e882253be8e95dfe4, type: 3}
+    claws:
+    - {fileID: 5625279302000000002, guid: 9dd44cc86c985d4e882253be8e95dfe4, type: 3}
+    - {fileID: 5625279302000000004, guid: 9dd44cc86c985d4e882253be8e95dfe4, type: 3}
+    legs:
+    - {fileID: 5625279302000000005, guid: 9dd44cc86c985d4e882253be8e95dfe4, type: 3}
+    - {fileID: 5625279302000000007, guid: 9dd44cc86c985d4e882253be8e95dfe4, type: 3}
+    - {fileID: 5625279302000000009, guid: 9dd44cc86c985d4e882253be8e95dfe4, type: 3}
+    - {fileID: 5625279302000000011, guid: 9dd44cc86c985d4e882253be8e95dfe4, type: 3}
+    feet:
+    - {fileID: 5625279302000000006, guid: 9dd44cc86c985d4e882253be8e95dfe4, type: 3}
+    - {fileID: 5625279302000000008, guid: 9dd44cc86c985d4e882253be8e95dfe4, type: 3}
+    - {fileID: 5625279302000000010, guid: 9dd44cc86c985d4e882253be8e95dfe4, type: 3}
+    - {fileID: 5625279302000000012, guid: 9dd44cc86c985d4e882253be8e95dfe4, type: 3}
+  - body: {fileID: 5625279302000000013, guid: 9dd44cc86c985d4e882253be8e95dfe4, type: 3}
+    arms:
+    - {fileID: 5625279302000000014, guid: 9dd44cc86c985d4e882253be8e95dfe4, type: 3}
+    - {fileID: 5625279302000000016, guid: 9dd44cc86c985d4e882253be8e95dfe4, type: 3}
+    claws:
+    - {fileID: 5625279302000000015, guid: 9dd44cc86c985d4e882253be8e95dfe4, type: 3}
+    - {fileID: 5625279302000000017, guid: 9dd44cc86c985d4e882253be8e95dfe4, type: 3}
+    legs:
+    - {fileID: 5625279302000000018, guid: 9dd44cc86c985d4e882253be8e95dfe4, type: 3}
+    - {fileID: 5625279302000000020, guid: 9dd44cc86c985d4e882253be8e95dfe4, type: 3}
+    - {fileID: 5625279302000000022, guid: 9dd44cc86c985d4e882253be8e95dfe4, type: 3}
+    - {fileID: 5625279302000000024, guid: 9dd44cc86c985d4e882253be8e95dfe4, type: 3}
+    feet:
+    - {fileID: 5625279302000000019, guid: 9dd44cc86c985d4e882253be8e95dfe4, type: 3}
+    - {fileID: 5625279302000000021, guid: 9dd44cc86c985d4e882253be8e95dfe4, type: 3}
+    - {fileID: 5625279302000000023, guid: 9dd44cc86c985d4e882253be8e95dfe4, type: 3}
+    - {fileID: 5625279302000000025, guid: 9dd44cc86c985d4e882253be8e95dfe4, type: 3}
+  - body: {fileID: 5625279302000000026, guid: 9dd44cc86c985d4e882253be8e95dfe4, type: 3}
+    arms:
+    - {fileID: 5625279302000000027, guid: 9dd44cc86c985d4e882253be8e95dfe4, type: 3}
+    - {fileID: 5625279302000000029, guid: 9dd44cc86c985d4e882253be8e95dfe4, type: 3}
+    claws:
+    - {fileID: 5625279302000000028, guid: 9dd44cc86c985d4e882253be8e95dfe4, type: 3}
+    - {fileID: 5625279302000000030, guid: 9dd44cc86c985d4e882253be8e95dfe4, type: 3}
+    legs:
+    - {fileID: 5625279302000000031, guid: 9dd44cc86c985d4e882253be8e95dfe4, type: 3}
+    - {fileID: 5625279302000000033, guid: 9dd44cc86c985d4e882253be8e95dfe4, type: 3}
+    - {fileID: 5625279302000000035, guid: 9dd44cc86c985d4e882253be8e95dfe4, type: 3}
+    - {fileID: 5625279302000000037, guid: 9dd44cc86c985d4e882253be8e95dfe4, type: 3}
+    feet:
+    - {fileID: 5625279302000000032, guid: 9dd44cc86c985d4e882253be8e95dfe4, type: 3}
+    - {fileID: 5625279302000000034, guid: 9dd44cc86c985d4e882253be8e95dfe4, type: 3}
+    - {fileID: 5625279302000000036, guid: 9dd44cc86c985d4e882253be8e95dfe4, type: 3}
+    - {fileID: 5625279302000000038, guid: 9dd44cc86c985d4e882253be8e95dfe4, type: 3}
+  phaseTwo: 0.667
+  phaseThree: 0.333
+  size: 1.38
+  healthScale: 3
+  movementSpeed: 6.5
+  arrivalSeconds: 0.85
+  transitionSeconds: 0.38
+  pincer:
+    windup: 0.7
+    strike: 0.38
+    recovery: 1.15
+    damage: 26
+  pressure:
+    windup: 0.76
+    strike: 0.68
+    recovery: 1.1
+    damage: 20
+  ram:
+    windup: 0.66
+    strike: 0.38
+    recovery: 1.4
+    damage: 34
+  volume: 0.45
+  impact: {fileID: 8300000, guid: 9929206c5132556b943ad496d4115214, type: 3}
+  phaseFault: {fileID: 8300000, guid: 82a835475fe25f42bf17b5ff635fbaec, type: 3}
+  collapse: {fileID: 8300000, guid: 8dbba31fb14556caa746b666c53c3821, type: 3}

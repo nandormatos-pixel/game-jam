@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 499d2ea396f76d244b7d41093e3b8976, type: 3}
+  m_Name: Pez cobre
+  m_EditorClassIdentifier: Abyss.CreatureLab::Abyss.CreatureLab.EelProfile
+  species: 0
+  seed: 813
+  length: 2
+  thickness: 0.275
+  segments: 27
+  headLength: 0.6
+  eyeSize: 0.869
+  eyeShape: 1.003
+  finSize: 0.52
+  photophores: 5
+  tentacleCount: 6
+  tentacleLength: 1.75
+  pulse: 0.16
+  outline: {r: 0.39215687, g: 0.25882354, b: 0.27686617, a: 0}
+  back: {r: 0.94070077, g: 0.14072466, b: 0.14651558, a: 1}
+  flank: {r: 0.23450124, g: 0.05513956, b: 0.043929454, a: 0.28235295}
+  belly: {r: 0.46630716, g: 0.07729887, b: 0.09731011, a: 0.65882355}
+  fin: {r: 0.63342315, g: 0.23475923, b: 0.2485069, a: 0.76862746}
+  iris: {r: 0.86522907, g: 0.86522907, b: 0.86522907, a: 1}
+  emission: {r: 0.78436655, g: 0.4513807, b: 0.4513807, a: 0.98039216}
+  glow: 2
+  cruiseSpeed: 3.6
+  frequency: 2.49
+  amplitude: 65
+  flexibility: 1
+  inertia: 0.931
+  damping: 13.1
+  turnRate: 466
+  maxPitch: 46.6

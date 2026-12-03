@@ -1,0 +1,224 @@
+.workshop {
+    --workshop-accent: #dfbd82;
+    --workshop-metal: #ae8053;
+    --workshop-panel: rgba(6, 31, 38, 0.96);
+    --workshop-card: #102d33;
+    --workshop-line: #536668;
+    --workshop-dim: #accbc9;
+    --workshop-shade: rgba(3, 18, 25, 0.43);
+    flex-grow: 1;
+    align-items: center;
+    justify-content: center;
+    color: #eefaf7;
+    background-color: #091820;
+}
+
+.workshop--deep {
+    --workshop-accent: #d5ae7d;
+    --workshop-metal: #bd795a;
+    --workshop-panel: rgba(25, 25, 38, 0.97);
+    --workshop-card: #182d33;
+    --workshop-line: #826076;
+    --workshop-dim: #cfbed0;
+    --workshop-shade: rgba(14, 10, 27, 0.58);
+}
+
+.workshop-backdrop, .workshop-shade {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+}
+
+.workshop-shade { background-color: var(--workshop-shade); }
+
+.workshop-console {
+    width: 94%;
+    max-height: 94%;
+    max-width: 900px;
+    font-size: 12px;
+}
+
+.workshop-header, .workshop-section, .workshop-vessel, .workshop-descend {
+    border-width: 1px;
+    border-color: var(--workshop-line);
+    border-radius: 1px;
+}
+
+.workshop-header {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    flex-shrink: 0;
+    min-height: 36px;
+    padding: 4px 12px;
+    margin-bottom: 10px;
+    background-color: var(--workshop-panel);
+    background-image: url("../GatheringArt/CorrodedPlate.png");
+    -unity-slice-left: 100;
+    -unity-slice-right: 100;
+    -unity-slice-top: 70;
+    -unity-slice-bottom: 70;
+    -unity-slice-scale: 0.14px;
+    border-width: 0;
+}
+
+.workshop-title { font-size: 20px; -unity-font-style: bold; }
+.workshop-next { color: var(--workshop-accent); -unity-font-style: bold; }
+
+.workshop-scroll { flex-grow: 0; flex-shrink: 1; min-height: 0; }
+.workshop-columns { flex-direction: row; }
+.workshop-sidebar { width: 27%; min-width: 206px; margin-right: 12px; }
+.workshop-main { flex-grow: 1; flex-basis: 0; min-width: 0; }
+.workshop--stacked .workshop-columns { flex-direction: column; }
+.workshop--stacked .workshop-sidebar { width: 100%; min-width: 0; margin-right: 0; }
+.workshop--stacked .workshop-main { flex-basis: auto; }
+
+.workshop-section {
+    background-color: var(--workshop-panel);
+    padding: 5px 8px 6px 8px;
+    margin-bottom: 9px;
+    border-top-color: var(--workshop-accent);
+}
+
+.workshop-section-title {
+    margin: 0 2px 5px 2px;
+    font-size: 14px;
+    color: var(--workshop-accent);
+    -unity-font-style: bold;
+}
+
+.workshop-grid { flex-direction: row; flex-wrap: wrap; }
+
+.workshop-stock-row, .workshop-metric {
+    flex-direction: row;
+    align-items: center;
+    min-height: 23px;
+    padding-left: 3px;
+}
+.workshop-stock-row { width: 25%; min-width: 48px; }
+.workshop--stacked .workshop-stock-row { width: auto; }
+.workshop-metric { width: 50%; }
+.workshop-metric-label { font-size: 11px; white-space: normal; }
+.workshop-resource-icon { width: 20px; height: 20px; flex-shrink: 0; }
+.workshop-number { margin: 0 0 0 3px; -unity-font-style: bold; flex-shrink: 0; }
+
+.workshop-vessel {
+    background-color: var(--workshop-card);
+    margin-bottom: 2px;
+}
+.workshop-portrait { height: 54px; }
+.workshop--stacked .workshop-portrait { height: 44px; }
+.workshop-barrels {
+    position: absolute;
+    right: 8px;
+    bottom: 5px;
+    flex-direction: column;
+}
+.workshop-barrel { width: 13px; height: 2px; margin-top: 2px; }
+.workshop-health-track { height: 4px; background-color: var(--workshop-line); margin: 2px 3px; }
+.workshop-health-fill { height: 100%; background-color: var(--workshop-accent); }
+
+.workshop-refine-slot, .workshop-upgrade-slot { padding: 3px; flex-shrink: 0; }
+.workshop-refine-slot { width: 50%; }
+.workshop-upgrade-slot { width: 33.333%; }
+.workshop--wide .workshop-upgrade-slot { width: 25%; }
+.workshop--stacked .workshop-upgrade-slot { width: 50%; }
+.workshop--narrow .workshop-refine-slot { width: 100%; }
+
+.workshop-card {
+    flex-grow: 1;
+    background-color: var(--workshop-card);
+    border-left-width: 2px;
+    border-left-color: var(--workshop-metal);
+    padding: 3px 4px 2px 4px;
+}
+
+.workshop-card-header { flex-direction: row; align-items: center; min-height: 27px; }
+.workshop-upgrade-badge { width: 26px; align-items: center; justify-content: center; flex-shrink: 0; }
+.workshop-upgrade-icon { width: 26px; height: 25px; }
+.workshop-upgrade-symbol { color: var(--workshop-accent); font-size: 11px; -unity-font-style: bold; }
+.workshop-upgrade-progress { flex-grow: 1; }
+.workshop-increase { margin: 0 0 0 3px; font-size: 11px; color: var(--workshop-dim); }
+.workshop-cost { flex-direction: row; flex-wrap: wrap; align-items: center; min-height: 19px; }
+.workshop-cost-item { flex-direction: row; align-items: center; margin-right: 3px; }
+.workshop-cost-item .workshop-resource-icon { width: 16px; height: 16px; }
+.workshop-cost-item--short { color: #ffbfab; }
+.workshop-cost-number { margin: 0; font-size: 11px; }
+.workshop-button {
+    width: 26px;
+    height: 26px;
+    flex-shrink: 0;
+    padding: 0;
+    background-image: none;
+    border-color: var(--workshop-line);
+    background-color: var(--workshop-panel);
+    color: var(--workshop-accent);
+    margin: 0;
+    font-size: 16px;
+    -unity-font-style: bold;
+}
+.workshop-button:hover, .workshop-button:focus {
+    border-color: var(--workshop-accent);
+    background-color: #264a52;
+    color: #ffffff;
+}
+.workshop-button:disabled {
+    color: var(--workshop-dim);
+    opacity: 0.56;
+}
+.workshop-recipe {
+    width: auto;
+    height: 32px;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--workshop-card);
+}
+.workshop-recipe .workshop-resource-icon { width: 24px; height: 24px; }
+.workshop-recipe-symbol { margin: 0 3px; -unity-text-align: middle-center; }
+
+.workshop-footer {
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    padding-top: 4px;
+}
+
+.workshop-status {
+    align-self: center;
+    color: var(--workshop-accent);
+    background-color: var(--workshop-panel);
+    white-space: normal;
+    min-height: 16px;
+    padding: 0 8px;
+    margin: 0;
+}
+
+.workshop-descend {
+    min-height: 31px;
+    width: 120px;
+    border-width: 3px;
+    border-color: var(--workshop-metal);
+    background-image: none;
+    background-color: var(--workshop-accent);
+    align-items: center;
+    justify-content: center;
+}
+.workshop-descend-label {
+    color: #102528;
+    -unity-font-style: bold;
+    font-size: 13px;
+    -unity-text-align: middle-center;
+}
+.workshop-descend--focused, .workshop-descend:hover { border-color: white; }
+.workshop-descend-hit {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    margin: 0;
+    opacity: 0;
+}

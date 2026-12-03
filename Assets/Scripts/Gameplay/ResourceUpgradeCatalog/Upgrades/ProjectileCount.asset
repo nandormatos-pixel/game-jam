@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 16e0bc0ff3179314586cc345a9d90e2d, type: 3}
+  m_Name: ProjectileCount
+  m_EditorClassIdentifier: Assembly-CSharp::ODS14.Gameplay.UpgradeDefinition
+  displayName: Proyectiles por ráfaga
+  effect: 6
+  tiers:
+  - increase: 1
+    cost:
+    - resource: {fileID: 11400000, guid: 600801b41be34d60a6e1e87f7541bc9c, type: 2}
+      quantity: 1
+      refined: 1
+    - resource: {fileID: 11400000, guid: a510f607622c15348acaf3e8497b5b1a, type: 2}
+      quantity: 2
+      refined: 0
+  - increase: 1
+    cost:
+    - resource: {fileID: 11400000, guid: 600801b41be34d60a6e1e87f7541bc9c, type: 2}
+      quantity: 1
+      refined: 1
+    - resource: {fileID: 11400000, guid: 044093f490a8d7546a443025c895f8f5, type: 2}
+      quantity: 1
+      refined: 1
+    - resource: {fileID: 11400000, guid: a510f607622c15348acaf3e8497b5b1a, type: 2}
+      quantity: 4
+      refined: 0
